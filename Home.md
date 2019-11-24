@@ -44,7 +44,7 @@
 
 ![none](https://github.com/semionovaa/github.io/blob/master/3..)
 
-* [Диаграмма формате .rsf](https://github.com/semionovaa/github.io/blob/master/L..)
+* [Диаграмма формате .rsf](https://github.com/vasilevaAE/github.io/blob/master/идб-16-05%20Vasileva.rsf)
 
 ### Описание участников автоматизируемой деятельности
 
