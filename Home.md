@@ -24,3 +24,31 @@
 * [Текст](https://github.com/vasilevaAE/github.io/blob/master/vasileva-2.txt) и [рисунок](https://github.com/vasilevaAE/github.io/blob/master/картинка%202.png) Диаграммы прецедентов<br>
 ![none](https://github.com/vasilevaAE/github.io/blob/master/картинка%202.png)
 ***
+
+
+## Лабораторная работа №2
+
+### Определение надсистемы (среды функционирования)
+
+* IDEF0-диаграмма (блок A0)
+
+![none](https://github.com/vasilevaAE/github.io/blob/master/Лаба-1.JPG)
+
+* IDEF0-диаграмма (блоки A1, A2, A3, A4)
+
+![none](https://github.com/vasilevaAE/github.io/blob/master/2%20лаба.jpg)
+
+### Определение автоматизируемых видов деятельности
+
+* DFD-диаграмма "Составление отчёта" (блок A3-03)
+
+![none](https://github.com/semionovaa/github.io/blob/master/3..)
+
+* [Диаграмма формате .rsf](https://github.com/semionovaa/github.io/blob/master/L..)
+
+### Описание участников автоматизируемой деятельности
+
+* [Текст](https://github.com/semionovaa/github.io/blob/master/2..) и [рисунок](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuRAw..)
+диаграммы прецедентов<br>
+![none](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuRAw..)
+***
