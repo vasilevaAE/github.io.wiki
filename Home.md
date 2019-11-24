@@ -34,7 +34,7 @@
 
 ![none](https://github.com/vasilevaAE/github.io/blob/master/Лаба-1.JPG)
 
-* IDEF0-диаграмма (блоки A1, A2, A3, A4)
+* IDEF0-диаграмма (блоки A1, A2, A3, A4, А5)
 
 ![none](https://github.com/vasilevaAE/github.io/blob/master/2%20лаба.jpg)
 
