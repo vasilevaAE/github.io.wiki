@@ -40,15 +40,15 @@
 
 ### Определение автоматизируемых видов деятельности
 
-* DFD-диаграмма "Составление отчёта" (блок A3-03)
+* DFD-диаграмма "Поиск рейсов" (блок A3)
 
-![none](https://github.com/semionovaa/github.io/blob/master/3..)
+![none](https://github.com/vasilevaAE/github.io/blob/master/%D0%90%D0%BD%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D0%B8%D1%8F%202019-11-25%20105720.png)
 
-* [Диаграмма формате .rsf](https://github.com/vasilevaAE/github.io/blob/master/идб-16-05%20Vasileva.rsf)
+* [Диаграмма формате .rsf](https://github.com/vasilevaAE/github.io/blob/master/%D0%B8%D0%B4%D0%B1-16-05%20Vasileva%202-%203%20%D0%BB%D0%B0%D0%B1%D0%B0.rsf)
 
 ### Описание участников автоматизируемой деятельности
 
-* [Текст](https://github.com/semionovaa/github.io/blob/master/2..) и [рисунок](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuRAw..)
+* [Текст](https://github.com/vasilevaAE/github.io/blob/master/2-1.txt) и [рисунок](https://github.com/vasilevaAE/github.io/blob/master/SoWkIImgAStDuRAwCF_2lWkxBZPVs7zXmyMc2rilxBxOOwMWgskde75XqiNk2nilxBlOe71X3r2suM8743S3LMtG16kS1rK8DcF7nSOBknGkDW2Ds7cn4IYmIHE_wVE0Whl1mXiKBco_iE72BY3U3ZURi3A7rBmKe1y0.png)
 диаграммы прецедентов<br>
-![none](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuRAw..)
+![none](https://github.com/vasilevaAE/github.io/blob/master/SoWkIImgAStDuRAwCF_2lWkxBZPVs7zXmyMc2rilxBxOOwMWgskde75XqiNk2nilxBlOe71X3r2suM8743S3LMtG16kS1rK8DcF7nSOBknGkDW2Ds7cn4IYmIHE_wVE0Whl1mXiKBco_iE72BY3U3ZURi3A7rBmKe1y0.png)
 ***
