@@ -52,3 +52,29 @@
 диаграммы прецедентов<br>
 ![none](https://github.com/vasilevaAE/github.io/blob/master/SoWkIImgAStDuRAwCF_2lWkxBZPVs7zXmyMc2rilxBxOOwMWgskde75XqiNk2nilxBlOe71X3r2suM8743S3LMtG16kS1rK8DcF7nSOBknGkDW2Ds7cn4IYmIHE_wVE0Whl1mXiKBco_iE72BY3U3ZURi3A7rBmKe1y0.png)
 ***
+
+
+## Лабораторная работа №3
+
+### Описание хранилищ данных
+
+* DFD-диаграмма "Поиск рейса" (блок A3)
+
+![none](https://github.com/vasilevaAE/github.io/blob/master/2%20%D0%BB%D0%B0%D0%B1%D0%B0.jpg)
+
+* [Диаграмма формате .rsf](https://github.com/vasilevaAE/github.io/blob/master/%D0%B8%D0%B4%D0%B1-16-05%20Vasileva%202-%203%20%D0%BB%D0%B0%D0%B1%D0%B0.rsf)
+
+### Описание взаимодействия участников автоматизируемой деятельности
+
+* [Текст](https://github.com/vasilevaAE/github.io/blob/master/3.txt) и [рисунок](https://github.com/vasilevaAE/github.io/blob/master/2.png)
+диаграммы
+ 
+последовательности<br>
+![none](https://github.com/vasilevaAE/github.io/blob/master/2.png)
+
+### Описание участников автоматизируемой деятельности
+
+* [Текст](https://github.com/vasilevaAE/github.io/blob/master/4.txt) и [рисунок](https://github.com/vasilevaAE/github.io/blob/master/3-3.png)
+диаграммы классов<br>
+![none](https://github.com/vasilevaAE/github.io/blob/master/3-3.png)
+***
